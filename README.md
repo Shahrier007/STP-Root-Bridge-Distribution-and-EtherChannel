@@ -39,3 +39,4 @@ This project demonstrates STP root bridge distribution across six VLANs using tw
 7. [Core Switch Failover](Screenshots/05-Core-Switch-Failover.png)
 8. [Failover STP Verification](Screenshots/06-Failover-STP-Verification.png)
 
+Tools: Cisco Packet Tracer
