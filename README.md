@@ -22,16 +22,20 @@ This project demonstrates STP root bridge distribution across six VLANs using tw
 - Port-Channel Configuration
 - Core Switch Failover
 
+
 ## Project Files
 
-- [Packet Tracer Project (.pkt)](Packet-Tracer/STP-Root-Bridge-Distribution-and-EtherChannel.pkt)
-- [Project Report (.pdf)](Documentation/STP-Project-Report.pdf)
+- [STP-Root-Bridge-Distribution-and-EtherChannel-Project-Report.pdf](Documentation/STP-Root-Bridge-Distribution-and-EtherChannel-Project-Report.pdf)
+- [STP-Root-Bridge-Distribution-and-EtherChannel.pkt](Packet-Tracer/STP-Root-Bridge-Distribution-and-EtherChannel.pkt)
 
 ## Screenshots
 
-- [Network Topology](Screenshots/01-Network-Topology.png)
-- [STP Root Bridge Distribution](Screenshots/02-STP-Root-Bridge-Distribution.png)
-- [STP Blocked Port Verification](Screenshots/03-STP-Blocked-Port-Verification.png)
-- [EtherChannel Verification](Screenshots/04-EtherChannel-Verification.png)
-- [Core Switch Failover](Screenshots/05-Core-Switch-Failover.png)
-- [Failover STP Verification](Screenshots/06-Failover-STP-Verification.png)
+1. [Network Topology](Screenshots/01-Network-Topology.png)
+2. [Core-1 STP Verification](Screenshots/02A-STP-Root-Bridge-Core-1.png)
+3. [Core-2 STP Verification](Screenshots/02B-STP-Root-Bridge-Core-2.png)
+4. [STP Blocked Port - VLAN 10](Screenshots/03A-STP-Blocked-Port-VLAN10.png)
+5. [STP Blocked Port - VLAN 50](Screenshots/03B-STP-Blocked-Port-VLAN50.png)
+6. [EtherChannel Verification](Screenshots/04%20%E2%80%93%20EtherChannel%20Verification.png)
+7. [Core Switch Failover](Screenshots/05-Core-Switch-Failover.png)
+8. [Failover STP Verification](Screenshots/06-Failover-STP-Verification.png)
+
